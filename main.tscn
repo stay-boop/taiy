@@ -1,9 +1,29 @@
 [gd_scene format=3 uid="uid://mtfkw48ix5my"]
 
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="1_ig7tw"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_7dm0k")
+
+[sub_resource type="Environment" id="Environment_0xm2m"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+
 [node name="main" type="Node3D" unique_id=2053823362]
 
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1134038044]
+environment = SubResource("Environment_0xm2m")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1249078656]
+transform = Transform3D(-0.47408816, -0.23529734, 0.8484548, 0, 0.96363044, 0.26723838, -0.88047737, 0.12669455, -0.4568458, 0, 0, 0)
+shadow_enabled = true
+
 [node name="floor" type="CSGBox3D" parent="." unique_id=568836041]
-transform = Transform3D(1.0945117, 1.5133992e-09, 0, 0, 1.094512, -1.8626451e-09, -7.45058e-09, 1.8626451e-09, 1.0945119, 650.14996, 36.6532, 888.7095)
+transform = Transform3D(1.0945117, 1.5133992e-09, 0, 0, 1.094512, -1.8626451e-09, -7.45058e-09, 1.8626451e-09, 1.0945119, 647.14996, 24.953197, 911.50946)
 size = Vector3(3366.1, 70.3, 5910.7)
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=1687178597]
@@ -96,11 +116,11 @@ height = 308.42813
 
 [node name="CSGCylinder3D3" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=93107825]
 transform = Transform3D(-0.6427876, 0.7660444, 0, -0.58682406, -0.49240386, -0.6427876, -0.4924038, -0.41317588, 0.76604444, 383.9, 835.31415, 1465.6)
-radius = 156.0
+radius = 180.5
 height = 6.4
 
 [node name="CSGCylinder3D5" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=615493735]
-transform = Transform3D(-0.7660444, -4.93285e-08, 0.6427875, 2.3955176e-08, 1, -5.800818e-08, -0.6427876, 3.3940943e-08, -0.7660444, 243.60002, 386.30014, 2281.1)
+transform = Transform3D(-0.7660444, -4.9328495e-08, 0.6427875, 2.395518e-08, 1, -5.8008183e-08, -0.6427876, 3.394094e-08, -0.7660444, 243.60002, 369.00012, 2212.7002)
 radius = 164.0
 height = 764.75
 
@@ -116,6 +136,12 @@ operation = 2
 size = Vector3(239.2, 280.6, 156.2)
 
 [node name="CSGTorus3D" type="CSGTorus3D" parent="CSGCombiner3D" unique_id=61911675]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 233.79996, 771.2, 2302.9)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 229, 764.5, 2221.3997)
 inner_radius = 121.8
 outer_radius = 97.8
+
+[node name="Camera3D" type="Camera3D" parent="CSGCombiner3D" unique_id=929663418]
+transform = Transform3D(0.30265898, 0.47900382, -0.82398593, 0, 0.86453354, 0.50257516, 0.9530989, -0.15210888, 0.26165885, -300.55737, 924.80444, 1293.1354)
+
+[node name="ProtoController" parent="." unique_id=1392569342 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -509.40002, 792.1, 1302.3)
