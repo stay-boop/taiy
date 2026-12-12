@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bj08ho8xwwta" path="res://assets/cobblestone_floor_04_diff_4k.jpg" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="1_ig7tw"]
-[ext_resource type="Texture2D" uid="uid://c73ye6krastg2" path="res://assets/rock_wall_07_diff_4k.jpg" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://ddtkt415c8qto" path="res://assets/rough_plaster_brick_02_diff_4k.jpg" id="2_h2yge"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -18,8 +18,8 @@ sky = SubResource("Sky_ig7tw")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lquwl"]
 albedo_texture = ExtResource("1_h2yge")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7mycd"]
-albedo_texture = ExtResource("2_1bvp3")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1bvp3"]
+albedo_texture = ExtResource("2_h2yge")
 
 [node name="main" type="Node3D" unique_id=2053823362]
 
@@ -57,6 +57,14 @@ size = Vector3(127.5, 186.8, 108.5)
 transform = Transform3D(1, -1.110223e-16, 5.583469e-24, -2.216844e-22, 1, 0, 3.996803e-15, 0, 1, -13.605286, -180.20648, -24.308289)
 size = Vector3(1001.60004, 34, 1019.9)
 
+[node name="stairs" type="CSGBox3D" parent="CSGCombiner3D/CSGBox3D2/CSGBox3D" unique_id=1084613672]
+transform = Transform3D(1, 1.110223e-16, -5.4800716e-23, 2.1920286e-22, 1, 0, 0, 0, 1, 38.94586, 21.576736, 133.12585)
+size = Vector3(56.5, 16.2, 40.3)
+
+[node name="stairs2" type="CSGBox3D" parent="CSGCombiner3D/CSGBox3D2/CSGBox3D" unique_id=35640938]
+transform = Transform3D(1, 1.110223e-16, -5.583469e-23, 2.2333877e-22, 1, 0, 0, 0, 1, 40.133606, 36.19512, 157.703)
+size = Vector3(56.5, 16.2, 40.3)
+
 [node name="CSGBox3D5" type="CSGBox3D" parent="CSGCombiner3D/CSGBox3D2" unique_id=808820382]
 transform = Transform3D(0.9136494, -1.2633177e-09, -2.1499144e-18, 1.0584219e-17, 0.9136492, 1.5548522e-09, 6.219412e-09, -1.5548522e-09, 0.9136493, 34.71753, -82.656006, -304.03052)
 size = Vector3(12.400001, 269.6, 289.9)
@@ -92,7 +100,7 @@ height = 242.06407
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=427564072]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 802.8002, 667.39996, 918.3001)
-material_override = SubResource("StandardMaterial3D_7mycd")
+material_override = SubResource("StandardMaterial3D_1bvp3")
 size = Vector3(822.2, 383.2, 1092)
 
 [node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D/CSGBox3D3" unique_id=1723577407]
@@ -113,8 +121,8 @@ operation = 2
 size = Vector3(714.2, 333.80002, 935.60004)
 
 [node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D/CSGBox3D3/CSGBox3D" unique_id=1390599055]
-transform = Transform3D(-4.3709935e-08, 0, -0.99997157, 0, 1, 0, 0.99997157, 0, -4.3709935e-08, 9.099487, -168.751, 270.80157)
-size = Vector3(189, 32.3, 233.2)
+transform = Transform3D(-4.3709818e-08, 0, -0.9999696, 0, 1, 0, 0.9999696, 0, -4.3709818e-08, 9.099487, -199.401, 270.8015)
+size = Vector3(189, 93.6, 233.2)
 
 [node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=146969804]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 667.7996, 239.75008, -2314)
